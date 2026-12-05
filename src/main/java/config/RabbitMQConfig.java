@@ -15,7 +15,8 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 public class RabbitMQConfig {
 
     public static final String EXCHANGE = "peerlearn.events";
-    public static final String ROUTING_KEY = "course.created";
+
+    public static final String ROUTING_KEY = "CourseCreated";
 
     @Bean
     public TopicExchange peerlearnExchange() {

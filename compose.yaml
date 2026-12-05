@@ -24,9 +24,12 @@ services:
     ports:
       - "8083:8083"
     environment:
-      SPRING_DATASOURCE_URL: jdbc:mysql://mysql-ms3:3306/peerlearn_course_db
-      SPRING_DATASOURCE_USERNAME: peerlearn
-      SPRING_DATASOURCE_PASSWORD: peerlearn_dev
+      SERVER_PORT: 8083
+      DB_URL: jdbc:mysql://mysql-ms3:3306/peerlearn_course_db
+      DB_USER: peerlearn
+      DB_PASSWORD: peerlearn_dev
+      EUREKA_ENABLED: "false"
+      COURSE_MESSAGING_ENABLED: "false"
     depends_on:
       mysql-ms3:
         condition: service_healthy

@@ -101,7 +101,7 @@ http://localhost:8083/swagger-ui/index.html
 
 RabbitMQ :
 - Exchange : peerlearn.events
-- Routing key : course.created
+- Routing key : CourseCreated
 - Event : CourseCreated
 - Consommateurs prévus : MS4, MS5 et MS7
 
